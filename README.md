@@ -1,50 +1,69 @@
-# Welcome to your Expo app 👋
+# SampleApp 📱
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A cross-platform mobile app built with [Expo](https://expo.dev) and React Native.
 
-## Get started
+## Getting Started
 
-1. Install dependencies
+### Prerequisites
+- Node.js (v18+)
+- [Expo Go](https://expo.dev/go) app on your phone, or iOS Simulator / Android Emulator
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation
 
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Start the development server
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Running on Simulators
 
-## Learn more
+```bash
+# iOS Simulator (requires Xcode)
+npm run ios
 
-To learn more about developing your project with Expo, look at the following resources:
+# Android Emulator (requires Android Studio)
+npm run android
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# Web browser
+npm run web
+```
 
-## Join the community
+## Tech Stack
 
-Join our community of developers creating universal apps.
+- **Framework:** React Native + Expo SDK 53
+- **Language:** TypeScript
+- **Navigation:** Expo Router (file-based)
+- **Styling:** StyleSheet API
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project Structure
+
+```
+SampleApp/
+├── app/                # Screens (file-based routing via Expo Router)
+│   ├── (tabs)/         # Tab navigator screens
+│   └── _layout.tsx     # Root layout
+├── components/         # Reusable UI components
+├── constants/          # Colors, config
+├── hooks/              # Custom React hooks
+└── assets/             # Images, fonts
+```
+
+## Git Workflow
+
+```bash
+# Create a new feature branch
+git checkout -b feature/my-feature
+
+# Commit your changes
+git add -A && git commit -m "feat: description"
+
+# Push to GitHub
+git push origin feature/my-feature
+```
+
+## License
+
+MIT
